@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Deep Talk Cards for Couples</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="background-container"></div>
+
+    <main class="app-container">
+        <h1>Lật bài Deep Talk 💖</h1>
+        <div id="card-container" class="card-container">
+            <div class="card" onclick="flipCard()">
+                <div class="card-face card-front">
+                    <p>Nhấn để bắt đầu</p>
+                </div>
+                <div class="card-face card-back">
+                    <img id="card-back-image" src="" alt="Random Memory">
+                </div>
+            </div>
+        </div>
+        <p id="progress-text">Câu hỏi 0 / 30</p>
+    </main>
+
+    <div id="final-message-screen" class="final-screen hidden">
+        <div class="final-content">
+            <img id="bouquet-image" src="images/bouquet.png" alt="Bó hoa" class="bouquet">
+            <p id="final-message-text">Đây là lời nhắn cuối cùng!</p>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
